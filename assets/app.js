@@ -22,6 +22,10 @@
       key: "n400",
       label: "N-400 (Naturalization)",
       dataUrl: "data/n400_quarterly.json",
+      // National (not field-office-level) monthly figures -- see
+      // scripts/ingest_n400_monthly.py. Absent on I-485 (no such report
+      // exists for it), which is what keeps the monthly extension N-400-only.
+      monthlyDataUrl: "data/n400_monthly.json",
       pageTitle: "USCIS N-400 Field Office Dashboard",
       pageDescription:
         "Quarterly N-400 naturalization application, approval, denial, and pending trends by USCIS field office.",
@@ -94,6 +98,7 @@
     mapSensitivity: "10", // one of MAP_SENSITIVITY_LEVELS' keys
     mapGeo: null, // cached { statesGeo, pathGen, projection } once the basemap loads
     dataset: null,
+    monthly: null, // national monthly extension rows (N-400 only) -- see monthlyExtensionRows()
     quarterKeys: [],
     officeIndex: [], // [{code, name, state}]
     selectedCode: "TOTAL",
@@ -248,10 +253,7 @@
   }
 
   function axisYearsArray() {
-    return state.quarterKeys.map((k) => {
-      const q = state.dataset.quarters[k];
-      return state.yearMode === "cy" ? calendarYearOf(q.periodEnd) : q.fy;
-    });
+    return activePeriods().map((p) => (state.yearMode === "cy" ? calendarYearOf(p.periodEnd) : p.fy));
   }
 
   // Presidential party in office as of each quarter's period end. Using
@@ -275,7 +277,7 @@
   }
 
   function partiesArray() {
-    return state.quarterKeys.map((k) => partyForPeriodEnd(state.dataset.quarters[k].periodEnd));
+    return activePeriods().map((p) => partyForPeriodEnd(p.periodEnd));
   }
 
   function yearBandsOptions() {
@@ -311,10 +313,7 @@
   }
 
   function quarterIndexForDate(dateStr) {
-    return state.quarterKeys.findIndex((k) => {
-      const q = state.dataset.quarters[k];
-      return dateStr >= q.periodStart && dateStr <= q.periodEnd;
-    });
+    return activePeriods().findIndex((p) => dateStr >= p.periodStart && dateStr <= p.periodEnd);
   }
 
   // Where a date falls within its quarter, as a 0-1 fraction of the way from
@@ -344,13 +343,14 @@
   // top of the next quarter's tick -- visually indistinguishable from
   // belonging to that next quarter instead of the one it's actually in.
   function milestoneMarkers() {
-    const n = state.quarterKeys.length;
+    const periods = activePeriods();
+    const n = periods.length;
     const markers = [];
     for (const m of milestonesForActiveForm()) {
       const idx = quarterIndexForDate(m.date);
       if (idx === -1) continue;
-      const q = state.dataset.quarters[state.quarterKeys[idx]];
-      const frac = dayFractionInQuarter(m.date, q.periodStart, q.periodEnd);
+      const p = periods[idx];
+      const frac = dayFractionInQuarter(m.date, p.periodStart, p.periodEnd);
       const rawIndex = idx + (frac - 0.5);
       markers.push({ index: Math.max(0, Math.min(n - 1, rawIndex)), text: m.text });
     }
@@ -364,7 +364,7 @@
   // milestoneMarkersPlugin below; pointRadius:0 keeps Chart.js from also
   // drawing one of its own (snapped to the quarter's integer index).
   function milestoneDatasets() {
-    const n = state.quarterKeys.length;
+    const n = activePeriods().length;
     const color = cssVar("--milestone-marker");
     const datasets = [];
     for (const m of milestonesForActiveForm()) {
@@ -491,6 +491,13 @@
     offices.sort((a, b) => a.state.localeCompare(b.state) || a.name.localeCompare(b.name));
     state.officeIndex = offices;
     state.totalLabel = totalLabel;
+
+    state.monthly = null;
+    if (formConfig().monthlyDataUrl) {
+      const monthlyRes = await fetch(formConfig().monthlyDataUrl);
+      const monthlyDataset = await monthlyRes.json();
+      state.monthly = monthlyDataset.months;
+    }
   }
 
   // ---------- Office picker ----------
@@ -612,16 +619,57 @@
     return o ? `${o.name.trim()}, ${o.state} — office code ${o.code}` : "";
   }
 
+  // ---------- Monthly extension (N-400 only, "All Field Offices" only) ----------
+  // USCIS also publishes a single national (not field-office-level) monthly
+  // N-400 workbook -- see scripts/ingest_n400_monthly.py. When it covers
+  // month(s) past the last quarter in the field-office dataset, those extra
+  // months are appended to the right of every time-series chart below, but
+  // only while viewing "All Field Offices": this report has no office
+  // breakdown, so periodOfficeRecord() naturally returns null for it under
+  // any other selection, same as a quarter an office didn't exist in yet.
+  function monthlyExtensionRows() {
+    if (state.selectedCode !== "TOTAL" || !state.monthly || !state.monthly.length) return [];
+    const lastQ = state.dataset.quarters[state.quarterKeys[state.quarterKeys.length - 1]];
+    return state.monthly.filter((m) => m.periodStart > lastQ.periodEnd);
+  }
+
+  // The period list every time-series chart/table iterates over: the
+  // quarterly backbone (state.quarterKeys -- left untouched everywhere else,
+  // including the map and outlier panel, which need real office-level data)
+  // plus any trailing monthly rows. Each entry is a period-shaped object
+  // (periodStart/periodEnd/label/offices, like a quarter) with isMonthly set
+  // so callers can tell which kind they've got.
+  function activePeriods() {
+    const quarterly = state.quarterKeys.map((k) =>
+      Object.assign({ isMonthly: false }, state.dataset.quarters[k])
+    );
+    const monthly = monthlyExtensionRows().map((m) => Object.assign({ isMonthly: true }, m));
+    return quarterly.concat(monthly);
+  }
+
+  // Index into activePeriods() where the monthly extension begins (equal to
+  // its full length when there's no extension, so "index >= this" is always
+  // false and every caller below is a no-op in that case).
+  function monthlyExtensionStartIndex() {
+    return state.quarterKeys.length;
+  }
+
   // ---------- Derived series ----------
   function officeRecord(quarterKey) {
     const q = state.dataset.quarters[quarterKey];
     return q.offices[state.selectedCode] || null;
   }
 
+  function periodOfficeRecord(period) {
+    return period.offices[state.selectedCode] || null;
+  }
+
   // Quarter label for chart tooltips and table rows -- kept in sync with
   // state.yearMode so it always matches what the x-axis itself is showing
   // (a tooltip reading "FY2015 Q1" while the axis reads "CY2014 Q4" would
-  // look like a bug, not a deliberate choice).
+  // look like a bug, not a deliberate choice). A monthly-extension period
+  // always shows its calendar month -- it's one specific month, not a
+  // quarter, so there's no FY/CY variant to pick between.
   function axisLabelFor(q) {
     if (state.yearMode === "cy") {
       return `CY${calendarYearOf(q.periodEnd)} Q${calendarQuarterOf(q.periodEnd)}`;
@@ -629,15 +677,19 @@
     return q.label;
   }
 
+  function periodDisplayLabel(period) {
+    return period.isMonthly ? period.label : axisLabelFor(period);
+  }
+
   function quarterLabels() {
-    return state.quarterKeys.map((k) => axisLabelFor(state.dataset.quarters[k]));
+    return activePeriods().map((p) => periodDisplayLabel(p));
   }
 
   function quarterLabelsForTable() {
-    return state.quarterKeys.map((k) => {
-      const q = state.dataset.quarters[k];
-      const label = axisLabelFor(q);
-      return q.needsVerification ? `${label} (PDF)` : label;
+    return activePeriods().map((p) => {
+      const label = periodDisplayLabel(p);
+      if (p.isMonthly) return `${label} (monthly)`;
+      return p.needsVerification ? `${label} (PDF)` : label;
     });
   }
 
@@ -645,8 +697,8 @@
     // bucket: "total" | "nat" | "mil"
     // undefined = office not present in this quarter's report at all;
     // null = office reported, but USCIS suppressed this specific value (D).
-    return state.quarterKeys.map((k) => {
-      const rec = officeRecord(k);
+    return activePeriods().map((p) => {
+      const rec = periodOfficeRecord(p);
       if (!rec) return undefined;
       return rec[bucket][field];
     });
@@ -657,12 +709,12 @@
   // suppressed (D) value, which implies the office reported but the cell
   // was withheld for a small count.
   function officeAvailability() {
-    return state.quarterKeys.map((k) => officeRecord(k) !== null);
+    return activePeriods().map((p) => periodOfficeRecord(p) !== null);
   }
 
   function suppressedFor(field, bucket) {
-    return state.quarterKeys.map((k) => {
-      const rec = officeRecord(k);
+    return activePeriods().map((p) => {
+      const rec = periodOfficeRecord(p);
       if (!rec) return false;
       return rec.suppressed[bucket][field];
     });
@@ -699,7 +751,7 @@
   function denialRateChangeSeries(lag) {
     const { denialRate } = rateSeries();
     const availability = officeAvailability();
-    return state.quarterKeys.map((_k, i) => {
+    return denialRate.map((_v, i) => {
       const j = i - lag;
       if (j < 0 || !availability[i] || !availability[j]) return undefined;
       const cur = denialRate[i];
@@ -717,8 +769,7 @@
     const approved = seriesFor("approved", bucket);
     const denied = seriesFor("denied", bucket);
     const availability = officeAvailability();
-    return state.quarterKeys.map((_k, i) => {
-      const r = received[i];
+    return received.map((r, i) => {
       const a = approved[i];
       const d = denied[i];
       if (r == null || a == null || d == null || r === 0) {
@@ -728,22 +779,24 @@
     });
   }
 
-  // Pending ÷ completions (approved + denied) × 3 months, active bucket -- a
-  // rough "quarters of backlog, in months" capacity gauge.
+  // Pending ÷ completions (approved + denied) × however many months that
+  // point covers (3 for a quarter, 1 for a monthly-extension point) --
+  // active bucket. A rough "backlog, in months" capacity gauge.
   function backlogMonthsSeries() {
     const bucket = activeBucket();
     const pending = seriesFor("pending", bucket);
     const approved = seriesFor("approved", bucket);
     const denied = seriesFor("denied", bucket);
     const availability = officeAvailability();
-    return state.quarterKeys.map((_k, i) => {
-      const p = pending[i];
+    const periods = activePeriods();
+    return pending.map((p, i) => {
       const a = approved[i];
       const d = denied[i];
       if (p == null || a == null || d == null || a + d === 0) {
         return availability[i] ? null : undefined;
       }
-      return (p / (a + d)) * 3;
+      const periodMonths = periods[i].isMonthly ? 1 : 3;
+      return (p / (a + d)) * periodMonths;
     });
   }
 
@@ -1581,8 +1634,12 @@
 
   // A milestone dataset is null at every quarter except the one it marks --
   // exclude it from the tooltip everywhere else, or every hover on every
-  // chart would show a bogus "suppressed (D)  Policy milestone" line.
+  // chart would show a bogus "suppressed (D)  Policy milestone" line. A
+  // monthlyFadeOverlay() dataset is pure decoration layered over another
+  // dataset's own line -- always excluded, or every hover in the monthly
+  // extension would show its series name twice.
   function tooltipItemFilter(item) {
+    if (item.dataset.isMonthlySplit) return false;
     if (!item.dataset.isMilestone) return true;
     return item.parsed.y !== null && item.parsed.y !== undefined;
   }
@@ -1649,13 +1706,38 @@
     );
   }
 
-  // A tick + short "Qn" label for every quarter that fits. autoSkip is
-  // width-aware and re-runs on resize, so a wide desktop chart shows every
-  // one of the 47 quarters while a narrow phone screen thins gracefully
-  // instead of rotating into an unreadable pile. A second row of "FYxxxx"
-  // labels grouping them is drawn by yearBandsPlugin in the space reserved
-  // by quarterXScale()'s afterFit.
+  // A purely cosmetic re-stroke of a line's own data, covering just the
+  // monthly-extension tail (see monthlyExtensionStartIndex()) in a lighter
+  // color, drawn on top of the dataset's normal full-length line -- a
+  // second full dataset rather than Chart.js's per-segment style
+  // resolution (segment.borderColor/borderDash), which turned out to
+  // silently fail to redraw for a short run of segments at the very end of
+  // a dataset in the Chart.js build this app vendors. A couple px wider
+  // than the line beneath it so it fully covers that line's color rather
+  // than leaving a sliver visible at the edges. Always excluded from the
+  // tooltip (isMonthlySplit) since the main dataset it overlays already
+  // reports every value here -- this is decoration, not new data. Returns
+  // null when there's no active extension, so callers can skip it.
+  function monthlyFadeOverlay(label, data, color) {
+    const start = monthlyExtensionStartIndex();
+    if (start >= data.length) return null;
+    const overlayData = data.map((v, i) => (i >= start - 1 ? v : undefined));
+    return lineDataset(label, overlayData, lightenColor(color, 0.55), {
+      borderWidth: 4,
+      isMonthlySplit: true,
+    });
+  }
+
+  // A tick + short "Qn" label for every quarter that fits (a monthly-
+  // extension point gets its bare month abbreviation, e.g. "Jul", instead --
+  // it's one specific month, not a quarter). autoSkip is width-aware and
+  // re-runs on resize, so a wide desktop chart shows every one of the 47+
+  // quarters while a narrow phone screen thins gracefully instead of
+  // rotating into an unreadable pile. A second row of "FYxxxx" labels
+  // grouping them is drawn by yearBandsPlugin in the space reserved by
+  // quarterXScale()'s afterFit.
   function quarterXTicks() {
+    const periods = activePeriods();
     return {
       autoSkip: true,
       autoSkipPadding: 6,
@@ -1664,10 +1746,10 @@
       color: cssVar("--text-muted"),
       font: { size: 10 },
       callback: (_value, index) => {
-        const k = state.quarterKeys[index];
-        const q = k ? state.dataset.quarters[k] : null;
-        if (!q) return "";
-        return `Q${state.yearMode === "cy" ? calendarQuarterOf(q.periodEnd) : q.quarter}`;
+        const p = periods[index];
+        if (!p) return "";
+        if (p.isMonthly) return p.label.split(" ")[0];
+        return `Q${state.yearMode === "cy" ? calendarQuarterOf(p.periodEnd) : p.quarter}`;
       },
     };
   }
@@ -1704,11 +1786,17 @@
       data: {
         labels,
         datasets: [
+          // Chart.js draws earlier-indexed datasets on top of later ones,
+          // so each monthlyFadeOverlay() has to come *before* the line it
+          // fades, not after -- see monthlyFadeOverlay()'s own comment.
+          monthlyFadeOverlay("Received", received, cssVar("--series-received")),
+          monthlyFadeOverlay("Approved", approved, cssVar("--series-approved")),
+          monthlyFadeOverlay("Denied", denied, cssVar("--series-denied")),
           lineDataset("Received", received, cssVar("--series-received")),
           lineDataset("Approved", approved, cssVar("--series-approved")),
           lineDataset("Denied", denied, cssVar("--series-denied")),
           ...milestoneDatasets(),
-        ],
+        ].filter(Boolean),
       },
       options: {
         responsive: true,
@@ -1732,7 +1820,7 @@
     renderTable("flow-table-wrap", {
       caption: `Applications received, approved, denied by quarter (${categoryLabel(bucket)})`,
       columns: ["Quarter", "Received", "Approved", "Denied"],
-      rows: state.quarterKeys.map((k, i) => [
+      rows: flowTableLabels.map((_label, i) => [
         flowTableLabels[i],
         received[i],
         approved[i],
@@ -1755,12 +1843,13 @@
       data: {
         labels,
         datasets: [
+          monthlyFadeOverlay("Pending", pending, cssVar("--series-pending")),
           lineDataset("Pending", pending, cssVar("--series-pending"), {
             backgroundColor: hexToRgba(cssVar("--series-pending"), 0.1),
             fill: true,
           }),
           ...milestoneDatasets(),
-        ],
+        ].filter(Boolean),
       },
       options: {
         responsive: true,
@@ -1784,7 +1873,7 @@
     renderTable("pending-table-wrap", {
       caption: `Pending cases at quarter end (${categoryLabel(bucket)})`,
       columns: ["Quarter", "Pending"],
-      rows: state.quarterKeys.map((k, i) => [pendingTableLabels[i], pending[i]]),
+      rows: pendingTableLabels.map((_label, i) => [pendingTableLabels[i], pending[i]]),
     });
   }
 
@@ -1801,9 +1890,10 @@
       data: {
         labels,
         datasets: [
+          monthlyFadeOverlay("Denial rate", denialRate, cssVar("--series-denial-rate")),
           lineDataset("Denial rate", denialRate, cssVar("--series-denial-rate")),
           ...milestoneDatasets(),
-        ],
+        ].filter(Boolean),
       },
       options: {
         responsive: true,
@@ -1839,7 +1929,7 @@
           ? `Denial rate, ${formConfig().rateBucketLabel}`
           : `Denial rate, ${categoryLabel(state.categoryKey)} category`,
       columns: ["Quarter", "Denial rate"],
-      rows: state.quarterKeys.map((k, i) => [
+      rows: rateTableLabels.map((_label, i) => [
         rateTableLabels[i],
         denialRate[i] == null ? denialRate[i] : `${denialRate[i].toFixed(1)}%`,
       ]),
@@ -1852,7 +1942,7 @@
     const lag = state.denialChangeLag;
     const change = denialRateChangeSeries(lag);
     const officeAvail = officeAvailability();
-    const changeAvailability = state.quarterKeys.map((_k, i) => {
+    const changeAvailability = change.map((_v, i) => {
       const j = i - lag;
       return j >= 0 && officeAvail[i] && officeAvail[j];
     });
@@ -1869,7 +1959,15 @@
     const upColor = cssVar("--series-denial-rate");
     const downColor = cssVar("--series-approval-rate");
     const flatColor = cssVar("--text-muted");
-    const barColors = change.map((v) => (v == null ? flatColor : v > 0 ? upColor : v < 0 ? downColor : flatColor));
+    const monthlyStart = monthlyExtensionStartIndex();
+    const barColors = change.map((v, i) => {
+      const base = v == null ? flatColor : v > 0 ? upColor : v < 0 ? downColor : flatColor;
+      // Faded, same idea as monthlyFadeOverlay() on the line charts, for
+      // bars in the monthly extension (see monthlyExtensionStartIndex()) --
+      // a no-op everywhere else, since that index is then past the data's
+      // end.
+      return i >= monthlyStart ? hexToRgba(base, 0.55) : base;
+    });
 
     destroyChart("denialChange");
     const ctx = document.getElementById("denial-change-chart").getContext("2d");
@@ -1921,7 +2019,7 @@
     renderTable("denial-change-table-wrap", {
       caption: `Denial rate change vs. ${lagLabel}`,
       columns: ["Quarter", "Change (pp)"],
-      rows: state.quarterKeys.map((k, i) => [
+      rows: changeTableLabels.map((_label, i) => [
         changeTableLabels[i],
         change[i] == null ? change[i] : fmtPp(change[i]),
       ]),
@@ -1942,6 +2040,7 @@
       data: {
         labels,
         datasets: [
+          monthlyFadeOverlay("Efficiency", efficiency, cssVar("--series-efficiency")),
           lineDataset("Efficiency", efficiency, cssVar("--series-efficiency")),
           lineDataset("Reference", reference, cssVar("--reference-line"), {
             borderWidth: 1,
@@ -1951,7 +2050,7 @@
             pointHitRadius: 0,
           }),
           ...milestoneDatasets(),
-        ],
+        ].filter(Boolean),
       },
       options: {
         responsive: true,
@@ -1982,7 +2081,7 @@
     renderTable("efficiency-table-wrap", {
       caption: `Efficiency (completions ÷ received, ${categoryLabel(activeBucket())})`,
       columns: ["Quarter", "Efficiency"],
-      rows: state.quarterKeys.map((k, i) => [
+      rows: efficiencyTableLabels.map((_label, i) => [
         efficiencyTableLabels[i],
         efficiency[i] == null ? efficiency[i] : efficiency[i].toFixed(2),
       ]),
@@ -2002,9 +2101,10 @@
       data: {
         labels,
         datasets: [
+          monthlyFadeOverlay("Backlog clearance time", backlog, cssVar("--series-backlog")),
           lineDataset("Backlog clearance time", backlog, cssVar("--series-backlog")),
           ...milestoneDatasets(),
-        ],
+        ].filter(Boolean),
       },
       options: {
         responsive: true,
@@ -2031,9 +2131,9 @@
 
     const backlogTableLabels = quarterLabelsForTable();
     renderTable("backlog-table-wrap", {
-      caption: `Backlog clearance time in months (pending ÷ completions × 3, ${categoryLabel(activeBucket())})`,
+      caption: `Backlog clearance time in months (pending ÷ completions × period length, ${categoryLabel(activeBucket())})`,
       columns: ["Quarter", "Backlog clearance (months)"],
-      rows: state.quarterKeys.map((k, i) => [
+      rows: backlogTableLabels.map((_label, i) => [
         backlogTableLabels[i],
         backlog[i] == null ? backlog[i] : backlog[i].toFixed(1),
       ]),
@@ -2047,6 +2147,22 @@
     const g = (bigint >> 8) & 255;
     const b = bigint & 255;
     return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+  }
+
+  // A solid (fully opaque) lightened version of `hex`, mixed toward white by
+  // `amount` (0-1). Used instead of a translucent rgba() for anything drawn
+  // on top of that same color's own full-opacity line (see
+  // monthlyFadeOverlay()) -- a translucent copy of a color layered over
+  // that *same* solid color underneath composites back to the original
+  // color exactly, so it wouldn't visibly fade anything.
+  function lightenColor(hex, amount) {
+    const h = hex.replace("#", "");
+    const bigint = parseInt(h, 16);
+    const mix = (channel) => Math.round(channel + (255 - channel) * amount);
+    const r = mix((bigint >> 16) & 255);
+    const g = mix((bigint >> 8) & 255);
+    const b = mix(bigint & 255);
+    return `rgb(${r}, ${g}, ${b})`;
   }
 
   // ---------- Table view ----------
@@ -2129,6 +2245,24 @@
       `were extracted from USCIS PDF reports rather than spreadsheets and haven't been independently ` +
       `verified against the source. Numbers could be misread during extraction — spot-check against the ` +
       `original PDF before relying on them.`;
+  }
+
+  function renderMonthlyExtensionNote() {
+    const el = document.getElementById("monthly-extension-note");
+    const rows = monthlyExtensionRows();
+    if (rows.length === 0) {
+      el.hidden = true;
+      return;
+    }
+    const span = rows.length === 1 ? rows[0].label : `${rows[0].label}–${rows[rows.length - 1].label}`;
+    el.hidden = false;
+    el.textContent =
+      `The charts above extend through ${span} (shown lighter) using USCIS's separately published national ` +
+      `monthly N-400 total — field-office-level data for this period isn't out yet. That report has no office ` +
+      `breakdown, so it only appears here while viewing "${state.totalLabel}"; picking a specific office stops ` +
+      `at the last full quarter. It also doesn't separate standard from military naturalization, so for these ` +
+      `extra months the Denial rate and Denial rate change charts (which otherwise exclude military cases) ` +
+      `combine both.`;
   }
 
   // ---------- Form-specific page text ----------
@@ -2229,6 +2363,7 @@
   function renderAll() {
     document.getElementById("office-meta").textContent = currentOfficeMeta();
     renderPdfQualityNote();
+    renderMonthlyExtensionNote();
     renderStats();
     renderFlowChart();
     renderPendingChart();
