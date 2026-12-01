@@ -351,6 +351,29 @@ one quarter (see Data-quality notes).
   monthly report has no such split, unlike the quarterly non-military rate
   the Denial rate chart otherwise uses) -- shown/hidden by the same
   condition as the extension itself.
+- **Monthly extension, extended to I-485:** the same mechanism now covers
+  I-485 too. The shared sheet-reading logic moved into
+  `scripts/parse_monthly_national.py` (both ingest scripts import it); I-485
+  isn't one sheet in USCIS's monthly workbook but six -- "I-485 family",
+  "I-485 employment", "I-485 asylum", "I-485 Cuban", "I-485 other", "I-485
+  refugee" -- so `scripts/ingest_i485_monthly.py` sums asylum + Cuban +
+  refugee into this dashboard's own "humanitarian" bucket (matching
+  `data/i485_quarterly.json`'s category split) and all six into "total",
+  writing `data/i485_monthly.json`. Unlike N-400's workbook, this one *is*
+  already broken out the same way the quarterly data is, category by
+  category, with nothing combined that wouldn't otherwise be -- so the
+  monthly extension note has no military-naturalization-style caveat to
+  append for I-485 (`FORMS.i485` simply has no `monthlyExtensionCaveat`;
+  `renderMonthlyExtensionNote()` only appends one when the active form
+  defines it). The raw workbook was renamed
+  `uscis_monthly_national_nov2022_oct2026_v9.xlsx` (it was only ever
+  N-400-specific in name, not in content) now that a second form's ingest
+  script reads from it too. Besides adding `monthlyDataUrl` to `FORMS.i485`
+  and generalizing that one note's wording, nothing else in app.js changed
+  -- `activePeriods()` and everything built on it (labels, series, axis
+  years, party shading, milestones, and the category toggle, which just
+  works since the monthly office record already has all four category
+  buckets) were already form-generic from the N-400 work.
 
 ## Local preview
 

@@ -4,93 +4,47 @@ Ingest USCIS's monthly national N-400 performance workbook into the
 dashboard's monthly dataset (data/n400_monthly.json).
 
 Usage:
-    python3 scripts/ingest_n400_monthly.py [data/raw/n400_monthly_national_*.xlsx]
+    python3 scripts/ingest_n400_monthly.py [data/raw/uscis_monthly_national_*.xlsx]
 
 This is a *different* report family from scripts/ingest_quarterly.py's
 field-office quarterly reports: USCIS also publishes a single national
 (not broken out by field office) monthly workbook with one row per month
-and one sheet per form. This script reads only that workbook's "N-400"
-sheet. Re-running replaces data/n400_monthly.json in full (the whole
-month range lives in one workbook, unlike the quarterly reports which
-arrive one file per quarter and get merged in place).
+and one sheet per form -- see scripts/parse_monthly_national.py for the
+shared sheet-reading logic (scripts/ingest_i485_monthly.py reads the same
+workbook's I-485 sheets). This script reads only its "N-400" sheet.
+Re-running replaces data/n400_monthly.json in full (the whole month range
+lives in one workbook, unlike the quarterly reports which arrive one file
+per quarter and get merged in place).
 
 The dashboard only ever shows these monthly figures as a trailing
 extension past the last quarter in data/n400_quarterly.json, and only
 when "All Field Offices" is selected there (this report has no office
 breakdown) -- see monthlyExtensionRows() in assets/app.js.
 """
-import calendar
-import datetime
 import json
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from parse_monthly_national import month_period, no_counts_suppressed, read_sheet_rows  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = REPO_ROOT / "data" / "raw"
 OUTPUT_PATH = REPO_ROOT / "data" / "n400_monthly.json"
 SHEET_NAME = "N-400"
 
-EXPECTED_HEADER = [
-    "Forms Received",
-    "Approvals",
-    "Denials",
-    "Completions",
-    "Pending",
-]
-
-
-def fiscal_year_of(d: datetime.date) -> int:
-    # USCIS fiscal years run October-September: Oct/Nov/Dec fall in the
-    # *next* calendar year's fiscal year (e.g. Nov 2022 -> FY2023).
-    return d.year + 1 if d.month >= 10 else d.year
-
-
-def fiscal_quarter_of(d: datetime.date) -> int:
-    return ((d.month - 10) % 12) // 3 + 1
-
 
 def ingest_file(path: Path):
     import openpyxl
 
     wb = openpyxl.load_workbook(path, data_only=True)
-    if SHEET_NAME not in wb.sheetnames:
-        raise SystemExit(f"{path}: no '{SHEET_NAME}' sheet (found: {wb.sheetnames})")
-    ws = wb[SHEET_NAME]
-
-    rows = list(ws.iter_rows(values_only=True))
-    header = [str(c).strip() if c is not None else None for c in rows[0]]
-    for i, expected in enumerate(EXPECTED_HEADER, start=1):
-        if header[i] != expected:
-            raise SystemExit(
-                f"{path}: unexpected column {i} header {header[i]!r} "
-                f"(expected {expected!r}) -- sheet layout may have changed"
-            )
+    rows = read_sheet_rows(wb, SHEET_NAME, path)
 
     months = []
-    for row in rows[1:]:
-        if row[0] is None:
-            continue
-        date = row[0]
-        if isinstance(date, datetime.datetime):
-            date = date.date()
-        if date.day != 1:
-            raise SystemExit(f"{path}: expected a month-start date, got {date}")
-        received, approved, denied, completions, pending = row[1:6]
-        if completions is not None and completions != approved + denied:
-            raise SystemExit(
-                f"{path}: {date}: Completions ({completions}) != "
-                f"Approvals + Denials ({approved}+{denied})"
-            )
-        period_end = date.replace(day=calendar.monthrange(date.year, date.month)[1])
-        fy = fiscal_year_of(date)
-        no_counts = {"received": False, "approved": False, "denied": False, "pending": False}
+    for r in rows:
         months.append(
             {
-                "periodStart": date.isoformat(),
-                "periodEnd": period_end.isoformat(),
-                "label": f"{date.strftime('%b')} {date.year}",
-                "fy": fy,
-                "fiscalQuarter": fiscal_quarter_of(date),
+                **month_period(r["date"]),
                 "offices": {
                     "TOTAL": {
                         "code": "TOTAL",
@@ -104,10 +58,10 @@ def ingest_file(path: Path):
                         # chart otherwise uses -- see the chart note this
                         # produces a caveat for in assets/app.js.
                         "nat": {
-                            "received": received,
-                            "approved": approved,
-                            "denied": denied,
-                            "pending": pending,
+                            "received": r["received"],
+                            "approved": r["approved"],
+                            "denied": r["denied"],
+                            "pending": r["pending"],
                         },
                         "mil": {
                             "received": None,
@@ -116,18 +70,17 @@ def ingest_file(path: Path):
                             "pending": None,
                         },
                         "total": {
-                            "received": received,
-                            "approved": approved,
-                            "denied": denied,
-                            "pending": pending,
+                            "received": r["received"],
+                            "approved": r["approved"],
+                            "denied": r["denied"],
+                            "pending": r["pending"],
                         },
-                        "suppressed": {"nat": no_counts, "mil": no_counts, "total": no_counts},
+                        "suppressed": no_counts_suppressed(["nat", "mil", "total"]),
                     }
                 },
             }
         )
 
-    months.sort(key=lambda m: m["periodStart"])
     return months
 
 
@@ -135,7 +88,7 @@ def main(argv):
     if argv:
         path = Path(argv[0])
     else:
-        candidates = sorted(RAW_DIR.glob("n400_monthly_national_*.xlsx"))
+        candidates = sorted(RAW_DIR.glob("uscis_monthly_national_*.xlsx"))
         if not candidates:
             print(__doc__)
             return 1
