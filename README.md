@@ -374,6 +374,31 @@ one quarter (see Data-quality notes).
   years, party shading, milestones, and the category toggle, which just
   works since the monthly office record already has all four category
   buckets) were already form-generic from the N-400 work.
+- **National-only quarters, not loose months:** the monthly extension
+  above originally appended each new month as its own point (so the tail
+  end of every chart briefly showed 4 narrow monthly ticks past the last
+  real quarter). It now groups those months by fiscal quarter and only
+  shows a *complete* one (all 3 months present), summed into a single
+  quarter-shaped entry (`aggregateNationalOnlyQuarter()`) -- flow fields
+  (received/approved/denied) summed across the 3 months, pending taken
+  from the last month (a point-in-time stock, not a flow -- same
+  distinction every quarterly report already makes). A trailing
+  *incomplete* fiscal quarter (today: Oct 2026 alone, one month into
+  FY2027 Q1) is held back from every chart entirely
+  (`nationalOnlyLeftoverMonths()`) rather than shown as a partial data
+  point -- except the Pending chart, which gets its own footnote reading
+  that latest month's pending count directly, since pending doesn't need
+  a full quarter to mean something the way a flow count does. Everything
+  renamed to match this shift away from loose months: `isMonthly` ->
+  `isNationalOnly`, `monthlyExtensionRows()` ->
+  `nationalOnlyQuarters()`/`nationalOnlyMonthGroups()`,
+  `monthlyFadeOverlay()` -> `nationalOnlyFadeOverlay()`,
+  `renderMonthlyExtensionNote()` -> `renderNationalOnlyNote()`. Because a
+  national-only quarter is now quarter-shaped (real `fy`/`quarter`/
+  `label` fields, not a bare month), most of the special-casing this
+  needed earlier fell away on its own -- `axisLabelFor()`,
+  `quarterXTicks()`, and `backlogMonthsSeries()`'s ×3 multiplier all just
+  work on it unmodified, the same as any other quarter.
 
 ## Local preview
 
