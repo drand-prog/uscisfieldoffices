@@ -1,0 +1,3654 @@
+{
+  "months": [
+    {
+      "periodStart": "2022-11-01",
+      "periodEnd": "2022-11-30",
+      "label": "Nov 2022",
+      "fy": 2023,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 30341,
+            "approved": 15571,
+            "denied": 1953,
+            "pending": 483846
+          },
+          "employment": {
+            "received": 12210,
+            "approved": 14565,
+            "denied": 938,
+            "pending": 186407
+          },
+          "humanitarian": {
+            "received": 8523,
+            "approved": 4814,
+            "denied": 1068,
+            "pending": 106820
+          },
+          "other": {
+            "received": 2212,
+            "approved": 1700,
+            "denied": 214,
+            "pending": 54984
+          },
+          "total": {
+            "received": 53286,
+            "approved": 36650,
+            "denied": 4173,
+            "pending": 832057
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2022-12-01",
+      "periodEnd": "2022-12-31",
+      "label": "Dec 2022",
+      "fy": 2023,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 34296,
+            "approved": 17975,
+            "denied": 2026,
+            "pending": 494093
+          },
+          "employment": {
+            "received": 16602,
+            "approved": 10741,
+            "denied": 1030,
+            "pending": 213085
+          },
+          "humanitarian": {
+            "received": 9583,
+            "approved": 4867,
+            "denied": 1052,
+            "pending": 110624
+          },
+          "other": {
+            "received": 2535,
+            "approved": 1594,
+            "denied": 154,
+            "pending": 57887
+          },
+          "total": {
+            "received": 63016,
+            "approved": 35177,
+            "denied": 4262,
+            "pending": 875689
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-01-31",
+      "label": "Jan 2023",
+      "fy": 2023,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 29459,
+            "approved": 25979,
+            "denied": 2242,
+            "pending": 498616
+          },
+          "employment": {
+            "received": 14162,
+            "approved": 9863,
+            "denied": 1421,
+            "pending": 217157
+          },
+          "humanitarian": {
+            "received": 9583,
+            "approved": 6215,
+            "denied": 1320,
+            "pending": 113085
+          },
+          "other": {
+            "received": 3761,
+            "approved": 2248,
+            "denied": 214,
+            "pending": 59523
+          },
+          "total": {
+            "received": 56965,
+            "approved": 44305,
+            "denied": 5197,
+            "pending": 888381
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-02-01",
+      "periodEnd": "2023-02-28",
+      "label": "Feb 2023",
+      "fy": 2023,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 29391,
+            "approved": 31452,
+            "denied": 2269,
+            "pending": 495096
+          },
+          "employment": {
+            "received": 8343,
+            "approved": 10761,
+            "denied": 1207,
+            "pending": 213796
+          },
+          "humanitarian": {
+            "received": 9564,
+            "approved": 5617,
+            "denied": 1400,
+            "pending": 115761
+          },
+          "other": {
+            "received": 2683,
+            "approved": 2411,
+            "denied": 241,
+            "pending": 59123
+          },
+          "total": {
+            "received": 49981,
+            "approved": 50241,
+            "denied": 5117,
+            "pending": 883776
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-03-01",
+      "periodEnd": "2023-03-31",
+      "label": "Mar 2023",
+      "fy": 2023,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 37128,
+            "approved": 41119,
+            "denied": 2405,
+            "pending": 496346
+          },
+          "employment": {
+            "received": 12122,
+            "approved": 13552,
+            "denied": 1326,
+            "pending": 211273
+          },
+          "humanitarian": {
+            "received": 15601,
+            "approved": 8426,
+            "denied": 1756,
+            "pending": 121270
+          },
+          "other": {
+            "received": 3466,
+            "approved": 3147,
+            "denied": 233,
+            "pending": 59598
+          },
+          "total": {
+            "received": 68317,
+            "approved": 66244,
+            "denied": 5720,
+            "pending": 888487
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-04-01",
+      "periodEnd": "2023-04-30",
+      "label": "Apr 2023",
+      "fy": 2023,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 33903,
+            "approved": 36063,
+            "denied": 2065,
+            "pending": 487395
+          },
+          "employment": {
+            "received": 9541,
+            "approved": 11291,
+            "denied": 1337,
+            "pending": 208146
+          },
+          "humanitarian": {
+            "received": 20375,
+            "approved": 7477,
+            "denied": 1375,
+            "pending": 132762
+          },
+          "other": {
+            "received": 2639,
+            "approved": 3223,
+            "denied": 252,
+            "pending": 56420
+          },
+          "total": {
+            "received": 66458,
+            "approved": 58054,
+            "denied": 5029,
+            "pending": 884723
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-05-01",
+      "periodEnd": "2023-05-31",
+      "label": "May 2023",
+      "fy": 2023,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 35506,
+            "approved": 33894,
+            "denied": 4260,
+            "pending": 483073
+          },
+          "employment": {
+            "received": 9479,
+            "approved": 10723,
+            "denied": 1361,
+            "pending": 205465
+          },
+          "humanitarian": {
+            "received": 27642,
+            "approved": 8924,
+            "denied": 511,
+            "pending": 151711
+          },
+          "other": {
+            "received": 3436,
+            "approved": 3224,
+            "denied": 245,
+            "pending": 58786
+          },
+          "total": {
+            "received": 76063,
+            "approved": 56765,
+            "denied": 6377,
+            "pending": 899035
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-06-01",
+      "periodEnd": "2023-06-30",
+      "label": "Jun 2023",
+      "fy": 2023,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 36743,
+            "approved": 27728,
+            "denied": 4356,
+            "pending": 486949
+          },
+          "employment": {
+            "received": 5468,
+            "approved": 9838,
+            "denied": 1070,
+            "pending": 200360
+          },
+          "humanitarian": {
+            "received": 27604,
+            "approved": 9093,
+            "denied": 425,
+            "pending": 169816
+          },
+          "other": {
+            "received": 4102,
+            "approved": 3116,
+            "denied": 258,
+            "pending": 59512
+          },
+          "total": {
+            "received": 73917,
+            "approved": 49775,
+            "denied": 6109,
+            "pending": 916637
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-07-01",
+      "periodEnd": "2023-07-31",
+      "label": "Jul 2023",
+      "fy": 2023,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 35286,
+            "approved": 28166,
+            "denied": 3563,
+            "pending": 492568
+          },
+          "employment": {
+            "received": 6310,
+            "approved": 8743,
+            "denied": 1159,
+            "pending": 196922
+          },
+          "humanitarian": {
+            "received": 24868,
+            "approved": 11942,
+            "denied": 501,
+            "pending": 182231
+          },
+          "other": {
+            "received": 3263,
+            "approved": 2672,
+            "denied": 267,
+            "pending": 59813
+          },
+          "total": {
+            "received": 69727,
+            "approved": 51523,
+            "denied": 5490,
+            "pending": 931534
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-08-01",
+      "periodEnd": "2023-08-31",
+      "label": "Aug 2023",
+      "fy": 2023,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 42583,
+            "approved": 31818,
+            "denied": 4876,
+            "pending": 497868
+          },
+          "employment": {
+            "received": 7377,
+            "approved": 10300,
+            "denied": 1630,
+            "pending": 192673
+          },
+          "humanitarian": {
+            "received": 29333,
+            "approved": 13440,
+            "denied": 780,
+            "pending": 196743
+          },
+          "other": {
+            "received": 3670,
+            "approved": 4022,
+            "denied": 348,
+            "pending": 59229
+          },
+          "total": {
+            "received": 82963,
+            "approved": 59580,
+            "denied": 7634,
+            "pending": 946513
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-09-01",
+      "periodEnd": "2023-09-30",
+      "label": "Sep 2023",
+      "fy": 2023,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 37706,
+            "approved": 28145,
+            "denied": 3642,
+            "pending": 506812
+          },
+          "employment": {
+            "received": 4181,
+            "approved": 11380,
+            "denied": 1768,
+            "pending": 184021
+          },
+          "humanitarian": {
+            "received": 25062,
+            "approved": 12584,
+            "denied": 955,
+            "pending": 207326
+          },
+          "other": {
+            "received": 2373,
+            "approved": 2280,
+            "denied": 556,
+            "pending": 58525
+          },
+          "total": {
+            "received": 69322,
+            "approved": 54389,
+            "denied": 6921,
+            "pending": 956684
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-10-01",
+      "periodEnd": "2023-10-31",
+      "label": "Oct 2023",
+      "fy": 2024,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 36493,
+            "approved": 29336,
+            "denied": 3282,
+            "pending": 509361
+          },
+          "employment": {
+            "received": 14943,
+            "approved": 6963,
+            "denied": 1014,
+            "pending": 191561
+          },
+          "humanitarian": {
+            "received": 28834,
+            "approved": 13426,
+            "denied": 865,
+            "pending": 221298
+          },
+          "other": {
+            "received": 2446,
+            "approved": 2289,
+            "denied": 325,
+            "pending": 58614
+          },
+          "total": {
+            "received": 82716,
+            "approved": 52014,
+            "denied": 5486,
+            "pending": 980834
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-11-01",
+      "periodEnd": "2023-11-30",
+      "label": "Nov 2023",
+      "fy": 2024,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 36735,
+            "approved": 26739,
+            "denied": 3627,
+            "pending": 517465
+          },
+          "employment": {
+            "received": 16180,
+            "approved": 6642,
+            "denied": 851,
+            "pending": 199082
+          },
+          "humanitarian": {
+            "received": 30572,
+            "approved": 13969,
+            "denied": 1164,
+            "pending": 237999
+          },
+          "other": {
+            "received": 3284,
+            "approved": 2362,
+            "denied": 316,
+            "pending": 57205
+          },
+          "total": {
+            "received": 86771,
+            "approved": 49712,
+            "denied": 5958,
+            "pending": 1011751
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-12-01",
+      "periodEnd": "2023-12-31",
+      "label": "Dec 2023",
+      "fy": 2024,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 37190,
+            "approved": 26702,
+            "denied": 3245,
+            "pending": 527964
+          },
+          "employment": {
+            "received": 11701,
+            "approved": 5225,
+            "denied": 742,
+            "pending": 204631
+          },
+          "humanitarian": {
+            "received": 35639,
+            "approved": 14787,
+            "denied": 815,
+            "pending": 256241
+          },
+          "other": {
+            "received": 3171,
+            "approved": 2280,
+            "denied": 270,
+            "pending": 58017
+          },
+          "total": {
+            "received": 87701,
+            "approved": 48994,
+            "denied": 5072,
+            "pending": 1046853
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-01-31",
+      "label": "Jan 2024",
+      "fy": 2024,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 34103,
+            "approved": 32159,
+            "denied": 4508,
+            "pending": 516130
+          },
+          "employment": {
+            "received": 11351,
+            "approved": 10645,
+            "denied": 971,
+            "pending": 204629
+          },
+          "humanitarian": {
+            "received": 34386,
+            "approved": 18551,
+            "denied": 713,
+            "pending": 270506
+          },
+          "other": {
+            "received": 3063,
+            "approved": 2359,
+            "denied": 342,
+            "pending": 58199
+          },
+          "total": {
+            "received": 82903,
+            "approved": 63714,
+            "denied": 6534,
+            "pending": 1049464
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-02-01",
+      "periodEnd": "2024-02-29",
+      "label": "Feb 2024",
+      "fy": 2024,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 36577,
+            "approved": 30621,
+            "denied": 4162,
+            "pending": 519113
+          },
+          "employment": {
+            "received": 13681,
+            "approved": 10428,
+            "denied": 1056,
+            "pending": 206916
+          },
+          "humanitarian": {
+            "received": 27574,
+            "approved": 23271,
+            "denied": 580,
+            "pending": 271436
+          },
+          "other": {
+            "received": 3551,
+            "approved": 2317,
+            "denied": 313,
+            "pending": 58240
+          },
+          "total": {
+            "received": 81383,
+            "approved": 66637,
+            "denied": 6111,
+            "pending": 1055705
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-03-01",
+      "periodEnd": "2024-03-31",
+      "label": "Mar 2024",
+      "fy": 2024,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 47194,
+            "approved": 34488,
+            "denied": 4006,
+            "pending": 528587
+          },
+          "employment": {
+            "received": 12173,
+            "approved": 9941,
+            "denied": 1140,
+            "pending": 207827
+          },
+          "humanitarian": {
+            "received": 28738,
+            "approved": 22599,
+            "denied": 590,
+            "pending": 275136
+          },
+          "other": {
+            "received": 2988,
+            "approved": 2660,
+            "denied": 336,
+            "pending": 58330
+          },
+          "total": {
+            "received": 91093,
+            "approved": 69688,
+            "denied": 6072,
+            "pending": 1069880
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-04-01",
+      "periodEnd": "2024-04-30",
+      "label": "Apr 2024",
+      "fy": 2024,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 59654,
+            "approved": 36890,
+            "denied": 4285,
+            "pending": 547637
+          },
+          "employment": {
+            "received": 7785,
+            "approved": 10273,
+            "denied": 900,
+            "pending": 205047
+          },
+          "humanitarian": {
+            "received": 23772,
+            "approved": 25364,
+            "denied": 473,
+            "pending": 271450
+          },
+          "other": {
+            "received": 2798,
+            "approved": 2555,
+            "denied": 319,
+            "pending": 57828
+          },
+          "total": {
+            "received": 94009,
+            "approved": 75082,
+            "denied": 5977,
+            "pending": 1081962
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-05-01",
+      "periodEnd": "2024-05-31",
+      "label": "May 2024",
+      "fy": 2024,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 32193,
+            "approved": 38424,
+            "denied": 4193,
+            "pending": 537936
+          },
+          "employment": {
+            "received": 7170,
+            "approved": 13020,
+            "denied": 999,
+            "pending": 198342
+          },
+          "humanitarian": {
+            "received": 22538,
+            "approved": 19996,
+            "denied": 547,
+            "pending": 272171
+          },
+          "other": {
+            "received": 3055,
+            "approved": 2621,
+            "denied": 303,
+            "pending": 58030
+          },
+          "total": {
+            "received": 64956,
+            "approved": 74061,
+            "denied": 6042,
+            "pending": 1066479
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-06-01",
+      "periodEnd": "2024-06-30",
+      "label": "Jun 2024",
+      "fy": 2024,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 33171,
+            "approved": 38896,
+            "denied": 4046,
+            "pending": 528841
+          },
+          "employment": {
+            "received": 6667,
+            "approved": 12307,
+            "denied": 1053,
+            "pending": 191795
+          },
+          "humanitarian": {
+            "received": 22338,
+            "approved": 13393,
+            "denied": 1530,
+            "pending": 279931
+          },
+          "other": {
+            "received": 2600,
+            "approved": 2151,
+            "denied": 252,
+            "pending": 58327
+          },
+          "total": {
+            "received": 64776,
+            "approved": 66747,
+            "denied": 6881,
+            "pending": 1058894
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2024-07-31",
+      "label": "Jul 2024",
+      "fy": 2024,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 39280,
+            "approved": 40776,
+            "denied": 4729,
+            "pending": 523124
+          },
+          "employment": {
+            "received": 9514,
+            "approved": 16231,
+            "denied": 1460,
+            "pending": 183441
+          },
+          "humanitarian": {
+            "received": 22645,
+            "approved": 11275,
+            "denied": 1931,
+            "pending": 289809
+          },
+          "other": {
+            "received": 2105,
+            "approved": 1950,
+            "denied": 289,
+            "pending": 58157
+          },
+          "total": {
+            "received": 73544,
+            "approved": 70232,
+            "denied": 8409,
+            "pending": 1054531
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-08-01",
+      "periodEnd": "2024-08-31",
+      "label": "Aug 2024",
+      "fy": 2024,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 43057,
+            "approved": 44044,
+            "denied": 4989,
+            "pending": 517614
+          },
+          "employment": {
+            "received": 11152,
+            "approved": 14043,
+            "denied": 1766,
+            "pending": 178644
+          },
+          "humanitarian": {
+            "received": 20400,
+            "approved": 18944,
+            "denied": 648,
+            "pending": 289731
+          },
+          "other": {
+            "received": 2062,
+            "approved": 1859,
+            "denied": 218,
+            "pending": 58216
+          },
+          "total": {
+            "received": 76671,
+            "approved": 78890,
+            "denied": 7621,
+            "pending": 1044205
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2024-09-30",
+      "label": "Sep 2024",
+      "fy": 2024,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 38409,
+            "approved": 35648,
+            "denied": 5179,
+            "pending": 515925
+          },
+          "employment": {
+            "received": 6801,
+            "approved": 1637,
+            "denied": 1626,
+            "pending": 182313
+          },
+          "humanitarian": {
+            "received": 20778,
+            "approved": 24994,
+            "denied": 567,
+            "pending": 282891
+          },
+          "other": {
+            "received": 1936,
+            "approved": 2142,
+            "denied": 303,
+            "pending": 57737
+          },
+          "total": {
+            "received": 67924,
+            "approved": 64421,
+            "denied": 7675,
+            "pending": 1038866
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2024-10-31",
+      "label": "Oct 2024",
+      "fy": 2025,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 47689,
+            "approved": 30043,
+            "denied": 4959,
+            "pending": 529816
+          },
+          "employment": {
+            "received": 15236,
+            "approved": 12825,
+            "denied": 1588,
+            "pending": 183342
+          },
+          "humanitarian": {
+            "received": 30752,
+            "approved": 27333,
+            "denied": 713,
+            "pending": 286013
+          },
+          "other": {
+            "received": 2356,
+            "approved": 2158,
+            "denied": 289,
+            "pending": 57651
+          },
+          "total": {
+            "received": 96033,
+            "approved": 72359,
+            "denied": 7549,
+            "pending": 1056822
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-11-01",
+      "periodEnd": "2024-11-30",
+      "label": "Nov 2024",
+      "fy": 2025,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 40239,
+            "approved": 26896,
+            "denied": 4115,
+            "pending": 539303
+          },
+          "employment": {
+            "received": 13575,
+            "approved": 9820,
+            "denied": 1096,
+            "pending": 185831
+          },
+          "humanitarian": {
+            "received": 31995,
+            "approved": 23276,
+            "denied": 714,
+            "pending": 293722
+          },
+          "other": {
+            "received": 1603,
+            "approved": 1491,
+            "denied": 214,
+            "pending": 57634
+          },
+          "total": {
+            "received": 87412,
+            "approved": 61483,
+            "denied": 6139,
+            "pending": 1076490
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-12-01",
+      "periodEnd": "2024-12-31",
+      "label": "Dec 2024",
+      "fy": 2025,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 41686,
+            "approved": 27556,
+            "denied": 4015,
+            "pending": 549946
+          },
+          "employment": {
+            "received": 10847,
+            "approved": 6453,
+            "denied": 1000,
+            "pending": 189370
+          },
+          "humanitarian": {
+            "received": 33724,
+            "approved": 21772,
+            "denied": 786,
+            "pending": 304983
+          },
+          "other": {
+            "received": 1696,
+            "approved": 1175,
+            "denied": 204,
+            "pending": 58039
+          },
+          "total": {
+            "received": 87953,
+            "approved": 56956,
+            "denied": 6005,
+            "pending": 1102338
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-01-31",
+      "label": "Jan 2025",
+      "fy": 2025,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 46129,
+            "approved": 30699,
+            "denied": 4950,
+            "pending": 560941
+          },
+          "employment": {
+            "received": 9334,
+            "approved": 8733,
+            "denied": 1291,
+            "pending": 201863
+          },
+          "humanitarian": {
+            "received": 35274,
+            "approved": 24137,
+            "denied": 744,
+            "pending": 315915
+          },
+          "other": {
+            "received": 1687,
+            "approved": 1538,
+            "denied": 294,
+            "pending": 45302
+          },
+          "total": {
+            "received": 92424,
+            "approved": 65107,
+            "denied": 7279,
+            "pending": 1124021
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-02-01",
+      "periodEnd": "2025-02-28",
+      "label": "Feb 2025",
+      "fy": 2025,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 43347,
+            "approved": 25479,
+            "denied": 5159,
+            "pending": 573826
+          },
+          "employment": {
+            "received": 8484,
+            "approved": 8892,
+            "denied": 1519,
+            "pending": 186955
+          },
+          "humanitarian": {
+            "received": 37113,
+            "approved": 26842,
+            "denied": 738,
+            "pending": 325595
+          },
+          "other": {
+            "received": 1686,
+            "approved": 2037,
+            "denied": 269,
+            "pending": 57676
+          },
+          "total": {
+            "received": 90630,
+            "approved": 63250,
+            "denied": 7685,
+            "pending": 1144052
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-03-01",
+      "periodEnd": "2025-03-31",
+      "label": "Mar 2025",
+      "fy": 2025,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 42729,
+            "approved": 21233,
+            "denied": 4868,
+            "pending": 592146
+          },
+          "employment": {
+            "received": 6505,
+            "approved": 7336,
+            "denied": 1398,
+            "pending": 185050
+          },
+          "humanitarian": {
+            "received": 40157,
+            "approved": 19669,
+            "denied": 599,
+            "pending": 345545
+          },
+          "other": {
+            "received": 1669,
+            "approved": 2126,
+            "denied": 374,
+            "pending": 56892
+          },
+          "total": {
+            "received": 91060,
+            "approved": 50364,
+            "denied": 7239,
+            "pending": 1179633
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-04-01",
+      "periodEnd": "2025-04-30",
+      "label": "Apr 2025",
+      "fy": 2025,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 45686,
+            "approved": 30910,
+            "denied": 6556,
+            "pending": 601381
+          },
+          "employment": {
+            "received": 6973,
+            "approved": 7906,
+            "denied": 1453,
+            "pending": 182819
+          },
+          "humanitarian": {
+            "received": 42126,
+            "approved": 7811,
+            "denied": 440,
+            "pending": 379418
+          },
+          "other": {
+            "received": 1593,
+            "approved": 2078,
+            "denied": 318,
+            "pending": 55810
+          },
+          "total": {
+            "received": 96378,
+            "approved": 48705,
+            "denied": 8767,
+            "pending": 1219428
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-05-01",
+      "periodEnd": "2025-05-31",
+      "label": "May 2025",
+      "fy": 2025,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 45424,
+            "approved": 44518,
+            "denied": 5985,
+            "pending": 597695
+          },
+          "employment": {
+            "received": 6563,
+            "approved": 8040,
+            "denied": 1091,
+            "pending": 180445
+          },
+          "humanitarian": {
+            "received": 38499,
+            "approved": 4974,
+            "denied": 446,
+            "pending": 412573
+          },
+          "other": {
+            "received": 1540,
+            "approved": 1877,
+            "denied": 262,
+            "pending": 55222
+          },
+          "total": {
+            "received": 92026,
+            "approved": 59409,
+            "denied": 7784,
+            "pending": 1245935
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-06-01",
+      "periodEnd": "2025-06-30",
+      "label": "Jun 2025",
+      "fy": 2025,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 41900,
+            "approved": 47713,
+            "denied": 5595,
+            "pending": 586762
+          },
+          "employment": {
+            "received": 9383,
+            "approved": 11199,
+            "denied": 968,
+            "pending": 177711
+          },
+          "humanitarian": {
+            "received": 34813,
+            "approved": 3212,
+            "denied": 462,
+            "pending": 443483
+          },
+          "other": {
+            "received": 1734,
+            "approved": 1667,
+            "denied": 291,
+            "pending": 55038
+          },
+          "total": {
+            "received": 87830,
+            "approved": 63791,
+            "denied": 7316,
+            "pending": 1262994
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-07-01",
+      "periodEnd": "2025-07-31",
+      "label": "Jul 2025",
+      "fy": 2025,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 48064,
+            "approved": 52181,
+            "denied": 6556,
+            "pending": 576735
+          },
+          "employment": {
+            "received": 11991,
+            "approved": 12520,
+            "denied": 954,
+            "pending": 176266
+          },
+          "humanitarian": {
+            "received": 35213,
+            "approved": 4582,
+            "denied": 362,
+            "pending": 473371
+          },
+          "other": {
+            "received": 1923,
+            "approved": 1971,
+            "denied": 328,
+            "pending": 54757
+          },
+          "total": {
+            "received": 97191,
+            "approved": 71254,
+            "denied": 8200,
+            "pending": 1281129
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-08-01",
+      "periodEnd": "2025-08-31",
+      "label": "Aug 2025",
+      "fy": 2025,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 38614,
+            "approved": 48366,
+            "denied": 6446,
+            "pending": 560751
+          },
+          "employment": {
+            "received": 6937,
+            "approved": 11827,
+            "denied": 1044,
+            "pending": 170429
+          },
+          "humanitarian": {
+            "received": 26875,
+            "approved": 6999,
+            "denied": 376,
+            "pending": 492137
+          },
+          "other": {
+            "received": 1615,
+            "approved": 3642,
+            "denied": 372,
+            "pending": 52364
+          },
+          "total": {
+            "received": 74041,
+            "approved": 70834,
+            "denied": 8238,
+            "pending": 1275681
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-09-01",
+      "periodEnd": "2025-09-30",
+      "label": "Sep 2025",
+      "fy": 2025,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 37819,
+            "approved": 48751,
+            "denied": 6771,
+            "pending": 543464
+          },
+          "employment": {
+            "received": 5739,
+            "approved": 2662,
+            "denied": 980,
+            "pending": 172563
+          },
+          "humanitarian": {
+            "received": 24781,
+            "approved": 7734,
+            "denied": 377,
+            "pending": 507256
+          },
+          "other": {
+            "received": 1650,
+            "approved": 3992,
+            "denied": 520,
+            "pending": 49759
+          },
+          "total": {
+            "received": 69989,
+            "approved": 63139,
+            "denied": 8648,
+            "pending": 1273042
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-10-01",
+      "periodEnd": "2025-10-31",
+      "label": "Oct 2025",
+      "fy": 2026,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 37288,
+            "approved": 40594,
+            "denied": 4947,
+            "pending": 535564
+          },
+          "employment": {
+            "received": 27938,
+            "approved": 9171,
+            "denied": 822,
+            "pending": 190583
+          },
+          "humanitarian": {
+            "received": 22648,
+            "approved": 6104,
+            "denied": 411,
+            "pending": 520935
+          },
+          "other": {
+            "received": 2217,
+            "approved": 2923,
+            "denied": 431,
+            "pending": 48756
+          },
+          "total": {
+            "received": 90091,
+            "approved": 58792,
+            "denied": 6611,
+            "pending": 1295838
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-11-01",
+      "periodEnd": "2025-11-30",
+      "label": "Nov 2025",
+      "fy": 2026,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 30043,
+            "approved": 29412,
+            "denied": 4471,
+            "pending": 531871
+          },
+          "employment": {
+            "received": 22923,
+            "approved": 5107,
+            "denied": 662,
+            "pending": 207737
+          },
+          "humanitarian": {
+            "received": 19148,
+            "approved": 4839,
+            "denied": 319,
+            "pending": 534488
+          },
+          "other": {
+            "received": 4837,
+            "approved": 1970,
+            "denied": 306,
+            "pending": 51387
+          },
+          "total": {
+            "received": 76951,
+            "approved": 41328,
+            "denied": 5758,
+            "pending": 1325483
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-12-01",
+      "periodEnd": "2025-12-31",
+      "label": "Dec 2025",
+      "fy": 2026,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 36012,
+            "approved": 24627,
+            "denied": 3853,
+            "pending": 539811
+          },
+          "employment": {
+            "received": 14907,
+            "approved": 7513,
+            "denied": 591,
+            "pending": 214585
+          },
+          "humanitarian": {
+            "received": 21892,
+            "approved": 660,
+            "denied": 74,
+            "pending": 555769
+          },
+          "other": {
+            "received": 2859,
+            "approved": 844,
+            "denied": 276,
+            "pending": 53142
+          },
+          "total": {
+            "received": 75670,
+            "approved": 33644,
+            "denied": 4794,
+            "pending": 1363307
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-01-31",
+      "label": "Jan 2026",
+      "fy": 2026,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 31504,
+            "approved": 23847,
+            "denied": 3578,
+            "pending": 543218
+          },
+          "employment": {
+            "received": 11946,
+            "approved": 8801,
+            "denied": 785,
+            "pending": 216923
+          },
+          "humanitarian": {
+            "received": 16693,
+            "approved": 385,
+            "denied": 77,
+            "pending": 571911
+          },
+          "other": {
+            "received": 3013,
+            "approved": 931,
+            "denied": 203,
+            "pending": 55043
+          },
+          "total": {
+            "received": 63156,
+            "approved": 33964,
+            "denied": 4643,
+            "pending": 1387095
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-02-01",
+      "periodEnd": "2026-02-28",
+      "label": "Feb 2026",
+      "fy": 2026,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 36702,
+            "approved": 21670,
+            "denied": 3885,
+            "pending": 554391
+          },
+          "employment": {
+            "received": 13391,
+            "approved": 12239,
+            "denied": 919,
+            "pending": 217117
+          },
+          "humanitarian": {
+            "received": 16264,
+            "approved": 382,
+            "denied": 89,
+            "pending": 587567
+          },
+          "other": {
+            "received": 4324,
+            "approved": 856,
+            "denied": 211,
+            "pending": 58340
+          },
+          "total": {
+            "received": 70681,
+            "approved": 35147,
+            "denied": 5104,
+            "pending": 1417415
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-03-01",
+      "periodEnd": "2026-03-31",
+      "label": "Mar 2026",
+      "fy": 2026,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 59202,
+            "approved": 26141,
+            "denied": 4843,
+            "pending": 582487
+          },
+          "employment": {
+            "received": 22301,
+            "approved": 20885,
+            "denied": 1047,
+            "pending": 217374
+          },
+          "humanitarian": {
+            "received": 18029,
+            "approved": 835,
+            "denied": 118,
+            "pending": 603891
+          },
+          "other": {
+            "received": 4109,
+            "approved": 1003,
+            "denied": 339,
+            "pending": 60729
+          },
+          "total": {
+            "received": 103641,
+            "approved": 48864,
+            "denied": 6347,
+            "pending": 1464481
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-04-01",
+      "periodEnd": "2026-04-30",
+      "label": "Apr 2026",
+      "fy": 2026,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 33780,
+            "approved": 20447,
+            "denied": 4526,
+            "pending": 591298
+          },
+          "employment": {
+            "received": 45289,
+            "approved": 16890,
+            "denied": 1268,
+            "pending": 244568
+          },
+          "humanitarian": {
+            "received": 15087,
+            "approved": 752,
+            "denied": 131,
+            "pending": 618064
+          },
+          "other": {
+            "received": 4140,
+            "approved": 897,
+            "denied": 210,
+            "pending": 64141
+          },
+          "total": {
+            "received": 98296,
+            "approved": 38986,
+            "denied": 6135,
+            "pending": 1518071
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-05-01",
+      "periodEnd": "2026-05-31",
+      "label": "May 2026",
+      "fy": 2026,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 31095,
+            "approved": 13597,
+            "denied": 3829,
+            "pending": 604796
+          },
+          "employment": {
+            "received": 35787,
+            "approved": 12848,
+            "denied": 863,
+            "pending": 266656
+          },
+          "humanitarian": {
+            "received": 12167,
+            "approved": 732,
+            "denied": 232,
+            "pending": 628698
+          },
+          "other": {
+            "received": 3137,
+            "approved": 820,
+            "denied": 202,
+            "pending": 66335
+          },
+          "total": {
+            "received": 82186,
+            "approved": 27997,
+            "denied": 5126,
+            "pending": 1566485
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-06-01",
+      "periodEnd": "2026-06-30",
+      "label": "Jun 2026",
+      "fy": 2026,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 30431,
+            "approved": 20910,
+            "denied": 4496,
+            "pending": 610101
+          },
+          "employment": {
+            "received": 16657,
+            "approved": 12216,
+            "denied": 1076,
+            "pending": 270157
+          },
+          "humanitarian": {
+            "received": 11012,
+            "approved": 1112,
+            "denied": 430,
+            "pending": 637636
+          },
+          "other": {
+            "received": 4608,
+            "approved": 634,
+            "denied": 196,
+            "pending": 70206
+          },
+          "total": {
+            "received": 62708,
+            "approved": 34872,
+            "denied": 6198,
+            "pending": 1588100
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-07-31",
+      "label": "Jul 2026",
+      "fy": 2026,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 29317,
+            "approved": 28271,
+            "denied": 6039,
+            "pending": 604449
+          },
+          "employment": {
+            "received": 14109,
+            "approved": 12927,
+            "denied": 1169,
+            "pending": 269963
+          },
+          "humanitarian": {
+            "received": 9829,
+            "approved": 1195,
+            "denied": 461,
+            "pending": 644882
+          },
+          "other": {
+            "received": 4353,
+            "approved": 699,
+            "denied": 192,
+            "pending": 73649
+          },
+          "total": {
+            "received": 57608,
+            "approved": 43092,
+            "denied": 7861,
+            "pending": 1592943
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-08-01",
+      "periodEnd": "2026-08-31",
+      "label": "Aug 2026",
+      "fy": 2026,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 29085,
+            "approved": 25232,
+            "denied": 5930,
+            "pending": 601751
+          },
+          "employment": {
+            "received": 13797,
+            "approved": 11694,
+            "denied": 1323,
+            "pending": 270857
+          },
+          "humanitarian": {
+            "received": 9107,
+            "approved": 1249,
+            "denied": 559,
+            "pending": 651959
+          },
+          "other": {
+            "received": 4242,
+            "approved": 746,
+            "denied": 204,
+            "pending": 77774
+          },
+          "total": {
+            "received": 56231,
+            "approved": 38921,
+            "denied": 8016,
+            "pending": 1602341
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-09-01",
+      "periodEnd": "2026-09-30",
+      "label": "Sep 2026",
+      "fy": 2026,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 40845,
+            "approved": 26428,
+            "denied": 5903,
+            "pending": 609857
+          },
+          "employment": {
+            "received": 17190,
+            "approved": 8068,
+            "denied": 1497,
+            "pending": 278532
+          },
+          "humanitarian": {
+            "received": 10004,
+            "approved": 1350,
+            "denied": 614,
+            "pending": 659850
+          },
+          "other": {
+            "received": 5647,
+            "approved": 2231,
+            "denied": 473,
+            "pending": 81711
+          },
+          "total": {
+            "received": 73686,
+            "approved": 38077,
+            "denied": 8487,
+            "pending": 1629950
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-10-01",
+      "periodEnd": "2026-10-31",
+      "label": "Oct 2026",
+      "fy": 2027,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Offices (National)",
+          "state": null,
+          "suppressed": {
+            "family": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "employment": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "humanitarian": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "other": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          },
+          "family": {
+            "received": 20408,
+            "approved": 19985,
+            "denied": 4398,
+            "pending": 605334
+          },
+          "employment": {
+            "received": 26172,
+            "approved": 12721,
+            "denied": 1434,
+            "pending": 290705
+          },
+          "humanitarian": {
+            "received": 5209,
+            "approved": 1258,
+            "denied": 342,
+            "pending": 664076
+          },
+          "other": {
+            "received": 2722,
+            "approved": 725,
+            "denied": 332,
+            "pending": 82396
+          },
+          "total": {
+            "received": 54511,
+            "approved": 34689,
+            "denied": 6506,
+            "pending": 1642511
+          }
+        }
+      }
+    }
+  ],
+  "sourceFile": "uscis_monthly_national_nov2022_oct2026_v9.xlsx",
+  "generatedNote": "Generated by scripts/ingest_i485_monthly.py from USCIS's monthly national (not field-office-level) I-485 workbook sheets (family / employment / asylum / Cuban / other / refugee, summed into this dashboard's family / employment / humanitarian / other / total buckets). Do not hand-edit; re-run the script against the source workbook instead."
+}

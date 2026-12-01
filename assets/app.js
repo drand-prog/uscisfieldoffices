@@ -23,9 +23,18 @@
       label: "N-400 (Naturalization)",
       dataUrl: "data/n400_quarterly.json",
       // National (not field-office-level) monthly figures -- see
-      // scripts/ingest_n400_monthly.py. Absent on I-485 (no such report
-      // exists for it), which is what keeps the monthly extension N-400-only.
+      // scripts/ingest_n400_monthly.py.
       monthlyDataUrl: "data/n400_monthly.json",
+      // This report combines standard + military naturalization into a
+      // single total, unlike the quarterly non-military rate the Denial
+      // rate chart otherwise uses -- renderMonthlyExtensionNote() appends
+      // this caveat for forms that have one. I-485's own monthly report
+      // (ingest_i485_monthly.py) has no such gap -- it's already broken out
+      // into this dashboard's own family/employment/humanitarian/other
+      // buckets -- so it has none.
+      monthlyExtensionCaveat:
+        "It also doesn't separate standard from military naturalization, so for these extra months the Denial " +
+        "rate and Denial rate change charts (which otherwise exclude military cases) combine both.",
       pageTitle: "USCIS N-400 Field Office Dashboard",
       pageDescription:
         "Quarterly N-400 naturalization application, approval, denial, and pending trends by USCIS field office.",
@@ -52,6 +61,10 @@
       key: "i485",
       label: "I-485 (Adjustment of Status)",
       dataUrl: "data/i485_quarterly.json",
+      // National (not field-office-level) monthly figures, already broken
+      // out into this form's own family/employment/humanitarian/other
+      // buckets -- see scripts/ingest_i485_monthly.py.
+      monthlyDataUrl: "data/i485_monthly.json",
       pageTitle: "USCIS I-485 Field Office Dashboard",
       pageDescription:
         "Quarterly I-485 adjustment-of-status application, approval, denial, and pending trends by USCIS field office and service center.",
@@ -2255,14 +2268,14 @@
       return;
     }
     const span = rows.length === 1 ? rows[0].label : `${rows[0].label}–${rows[rows.length - 1].label}`;
+    const formName = formConfig().label.split(" ")[0]; // "N-400" / "I-485" off of e.g. "N-400 (Naturalization)"
     el.hidden = false;
     el.textContent =
       `The charts above extend through ${span} (shown lighter) using USCIS's separately published national ` +
-      `monthly N-400 total — field-office-level data for this period isn't out yet. That report has no office ` +
-      `breakdown, so it only appears here while viewing "${state.totalLabel}"; picking a specific office stops ` +
-      `at the last full quarter. It also doesn't separate standard from military naturalization, so for these ` +
-      `extra months the Denial rate and Denial rate change charts (which otherwise exclude military cases) ` +
-      `combine both.`;
+      `monthly ${formName} total — field-office-level data for this period isn't out yet. That report has no ` +
+      `office breakdown, so it only appears here while viewing "${state.totalLabel}"; picking a specific office ` +
+      `stops at the last full quarter.` +
+      (formConfig().monthlyExtensionCaveat ? ` ${formConfig().monthlyExtensionCaveat}` : "");
   }
 
   // ---------- Form-specific page text ----------
