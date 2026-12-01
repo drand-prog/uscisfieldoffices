@@ -1,0 +1,2502 @@
+{
+  "months": [
+    {
+      "periodStart": "2022-11-01",
+      "periodEnd": "2022-11-30",
+      "label": "Nov 2022",
+      "fy": 2023,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 60671,
+            "approved": 79632,
+            "denied": 7676,
+            "pending": 506183
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 60671,
+            "approved": 79632,
+            "denied": 7676,
+            "pending": 506183
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2022-12-01",
+      "periodEnd": "2022-12-31",
+      "label": "Dec 2022",
+      "fy": 2023,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 59253,
+            "approved": 75119,
+            "denied": 7649,
+            "pending": 479331
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 59253,
+            "approved": 75119,
+            "denied": 7649,
+            "pending": 479331
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-01-31",
+      "label": "Jan 2023",
+      "fy": 2023,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 75022,
+            "approved": 76054,
+            "denied": 8123,
+            "pending": 474549
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 75022,
+            "approved": 76054,
+            "denied": 8123,
+            "pending": 474549
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-02-01",
+      "periodEnd": "2023-02-28",
+      "label": "Feb 2023",
+      "fy": 2023,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 67536,
+            "approved": 68616,
+            "denied": 7487,
+            "pending": 463204
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 67536,
+            "approved": 68616,
+            "denied": 7487,
+            "pending": 463204
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-03-01",
+      "periodEnd": "2023-03-31",
+      "label": "Mar 2023",
+      "fy": 2023,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 78892,
+            "approved": 72355,
+            "denied": 7863,
+            "pending": 461397
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 78892,
+            "approved": 72355,
+            "denied": 7863,
+            "pending": 461397
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-04-01",
+      "periodEnd": "2023-04-30",
+      "label": "Apr 2023",
+      "fy": 2023,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 71137,
+            "approved": 61313,
+            "denied": 6776,
+            "pending": 464301
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 71137,
+            "approved": 61313,
+            "denied": 6776,
+            "pending": 464301
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-05-01",
+      "periodEnd": "2023-05-31",
+      "label": "May 2023",
+      "fy": 2023,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 68364,
+            "approved": 62585,
+            "denied": 6565,
+            "pending": 462758
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 68364,
+            "approved": 62585,
+            "denied": 6565,
+            "pending": 462758
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-06-01",
+      "periodEnd": "2023-06-30",
+      "label": "Jun 2023",
+      "fy": 2023,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 64906,
+            "approved": 65584,
+            "denied": 6396,
+            "pending": 456610
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 64906,
+            "approved": 65584,
+            "denied": 6396,
+            "pending": 456610
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-07-01",
+      "periodEnd": "2023-07-31",
+      "label": "Jul 2023",
+      "fy": 2023,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 69927,
+            "approved": 66025,
+            "denied": 6283,
+            "pending": 453991
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 69927,
+            "approved": 66025,
+            "denied": 6283,
+            "pending": 453991
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-08-01",
+      "periodEnd": "2023-08-31",
+      "label": "Aug 2023",
+      "fy": 2023,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 78137,
+            "approved": 83838,
+            "denied": 7045,
+            "pending": 442543
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 78137,
+            "approved": 83838,
+            "denied": 7045,
+            "pending": 442543
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-09-01",
+      "periodEnd": "2023-09-30",
+      "label": "Sep 2023",
+      "fy": 2023,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 69644,
+            "approved": 84213,
+            "denied": 6923,
+            "pending": 418559
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 69644,
+            "approved": 84213,
+            "denied": 6923,
+            "pending": 418559
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-10-01",
+      "periodEnd": "2023-10-31",
+      "label": "Oct 2023",
+      "fy": 2024,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 69523,
+            "approved": 63078,
+            "denied": 6954,
+            "pending": 417681
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 69523,
+            "approved": 63078,
+            "denied": 6954,
+            "pending": 417681
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-11-01",
+      "periodEnd": "2023-11-30",
+      "label": "Nov 2023",
+      "fy": 2024,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 66062,
+            "approved": 63769,
+            "denied": 6069,
+            "pending": 415212
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 66062,
+            "approved": 63769,
+            "denied": 6069,
+            "pending": 415212
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2023-12-01",
+      "periodEnd": "2023-12-31",
+      "label": "Dec 2023",
+      "fy": 2024,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 64383,
+            "approved": 55063,
+            "denied": 5773,
+            "pending": 416964
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 64383,
+            "approved": 55063,
+            "denied": 5773,
+            "pending": 416964
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-01-31",
+      "label": "Jan 2024",
+      "fy": 2024,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 78895,
+            "approved": 67730,
+            "denied": 6854,
+            "pending": 422033
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 78895,
+            "approved": 67730,
+            "denied": 6854,
+            "pending": 422033
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-02-01",
+      "periodEnd": "2024-02-29",
+      "label": "Feb 2024",
+      "fy": 2024,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 81332,
+            "approved": 68971,
+            "denied": 6663,
+            "pending": 426255
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 81332,
+            "approved": 68971,
+            "denied": 6663,
+            "pending": 426255
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-03-01",
+      "periodEnd": "2024-03-31",
+      "label": "Mar 2024",
+      "fy": 2024,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 123151,
+            "approved": 76755,
+            "denied": 6475,
+            "pending": 465561
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 123151,
+            "approved": 76755,
+            "denied": 6475,
+            "pending": 465561
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-04-01",
+      "periodEnd": "2024-04-30",
+      "label": "Apr 2024",
+      "fy": 2024,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 79844,
+            "approved": 72534,
+            "denied": 7003,
+            "pending": 466275
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 79844,
+            "approved": 72534,
+            "denied": 7003,
+            "pending": 466275
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-05-01",
+      "periodEnd": "2024-05-31",
+      "label": "May 2024",
+      "fy": 2024,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 83506,
+            "approved": 76411,
+            "denied": 6906,
+            "pending": 466291
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 83506,
+            "approved": 76411,
+            "denied": 6906,
+            "pending": 466291
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-06-01",
+      "periodEnd": "2024-06-30",
+      "label": "Jun 2024",
+      "fy": 2024,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 74586,
+            "approved": 69705,
+            "denied": 5664,
+            "pending": 465136
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 74586,
+            "approved": 69705,
+            "denied": 5664,
+            "pending": 465136
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2024-07-31",
+      "label": "Jul 2024",
+      "fy": 2024,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 92498,
+            "approved": 67437,
+            "denied": 6305,
+            "pending": 483611
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 92498,
+            "approved": 67437,
+            "denied": 6305,
+            "pending": 483611
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-08-01",
+      "periodEnd": "2024-08-31",
+      "label": "Aug 2024",
+      "fy": 2024,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 95254,
+            "approved": 64790,
+            "denied": 6435,
+            "pending": 507844
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 95254,
+            "approved": 64790,
+            "denied": 6435,
+            "pending": 507844
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2024-09-30",
+      "label": "Sep 2024",
+      "fy": 2024,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 88501,
+            "approved": 73159,
+            "denied": 5646,
+            "pending": 517125
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 88501,
+            "approved": 73159,
+            "denied": 5646,
+            "pending": 517125
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2024-10-31",
+      "label": "Oct 2024",
+      "fy": 2025,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 81118,
+            "approved": 72681,
+            "denied": 6087,
+            "pending": 521418
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 81118,
+            "approved": 72681,
+            "denied": 6087,
+            "pending": 521418
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-11-01",
+      "periodEnd": "2024-11-30",
+      "label": "Nov 2024",
+      "fy": 2025,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 85640,
+            "approved": 66293,
+            "denied": 5441,
+            "pending": 533709
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 85640,
+            "approved": 66293,
+            "denied": 5441,
+            "pending": 533709
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2024-12-01",
+      "periodEnd": "2024-12-31",
+      "label": "Dec 2024",
+      "fy": 2025,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 74910,
+            "approved": 66998,
+            "denied": 5815,
+            "pending": 535601
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 74910,
+            "approved": 66998,
+            "denied": 5815,
+            "pending": 535601
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-01-31",
+      "label": "Jan 2025",
+      "fy": 2025,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 87174,
+            "approved": 74957,
+            "denied": 6914,
+            "pending": 540820
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 87174,
+            "approved": 74957,
+            "denied": 6914,
+            "pending": 540820
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-02-01",
+      "periodEnd": "2025-02-28",
+      "label": "Feb 2025",
+      "fy": 2025,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 79442,
+            "approved": 76002,
+            "denied": 7847,
+            "pending": 531595
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 79442,
+            "approved": 76002,
+            "denied": 7847,
+            "pending": 531595
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-03-01",
+      "periodEnd": "2025-03-31",
+      "label": "Mar 2025",
+      "fy": 2025,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 96982,
+            "approved": 83989,
+            "denied": 8034,
+            "pending": 538903
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 96982,
+            "approved": 83989,
+            "denied": 8034,
+            "pending": 538903
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-04-01",
+      "periodEnd": "2025-04-30",
+      "label": "Apr 2025",
+      "fy": 2025,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 93866,
+            "approved": 88488,
+            "denied": 8604,
+            "pending": 535141
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 93866,
+            "approved": 88488,
+            "denied": 8604,
+            "pending": 535141
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-05-01",
+      "periodEnd": "2025-05-31",
+      "label": "May 2025",
+      "fy": 2025,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 84238,
+            "approved": 82102,
+            "denied": 7488,
+            "pending": 530238
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 84238,
+            "approved": 82102,
+            "denied": 7488,
+            "pending": 530238
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-06-01",
+      "periodEnd": "2025-06-30",
+      "label": "Jun 2025",
+      "fy": 2025,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 80259,
+            "approved": 70704,
+            "denied": 7105,
+            "pending": 532310
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 80259,
+            "approved": 70704,
+            "denied": 7105,
+            "pending": 532310
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-07-01",
+      "periodEnd": "2025-07-31",
+      "label": "Jul 2025",
+      "fy": 2025,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 80119,
+            "approved": 72334,
+            "denied": 7743,
+            "pending": 532052
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 80119,
+            "approved": 72334,
+            "denied": 7743,
+            "pending": 532052
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-08-01",
+      "periodEnd": "2025-08-31",
+      "label": "Aug 2025",
+      "fy": 2025,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 76056,
+            "approved": 71866,
+            "denied": 7057,
+            "pending": 528842
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 76056,
+            "approved": 71866,
+            "denied": 7057,
+            "pending": 528842
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-09-01",
+      "periodEnd": "2025-09-30",
+      "label": "Sep 2025",
+      "fy": 2025,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 87903,
+            "approved": 71181,
+            "denied": 7198,
+            "pending": 537769
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 87903,
+            "approved": 71181,
+            "denied": 7198,
+            "pending": 537769
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-10-01",
+      "periodEnd": "2025-10-31",
+      "label": "Oct 2025",
+      "fy": 2026,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 169159,
+            "approved": 58692,
+            "denied": 6852,
+            "pending": 641468
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 169159,
+            "approved": 58692,
+            "denied": 6852,
+            "pending": 641468
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-11-01",
+      "periodEnd": "2025-11-30",
+      "label": "Nov 2025",
+      "fy": 2026,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 41478,
+            "approved": 48691,
+            "denied": 6173,
+            "pending": 627819
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 41478,
+            "approved": 48691,
+            "denied": 6173,
+            "pending": 627819
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2025-12-01",
+      "periodEnd": "2025-12-31",
+      "label": "Dec 2025",
+      "fy": 2026,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 42569,
+            "approved": 42512,
+            "denied": 5168,
+            "pending": 622664
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 42569,
+            "approved": 42512,
+            "denied": 5168,
+            "pending": 622664
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-01-31",
+      "label": "Jan 2026",
+      "fy": 2026,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 46385,
+            "approved": 32862,
+            "denied": 4970,
+            "pending": 630860
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 46385,
+            "approved": 32862,
+            "denied": 4970,
+            "pending": 630860
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-02-01",
+      "periodEnd": "2026-02-28",
+      "label": "Feb 2026",
+      "fy": 2026,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 44508,
+            "approved": 23626,
+            "denied": 4462,
+            "pending": 647193
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 44508,
+            "approved": 23626,
+            "denied": 4462,
+            "pending": 647193
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-03-01",
+      "periodEnd": "2026-03-31",
+      "label": "Mar 2026",
+      "fy": 2026,
+      "fiscalQuarter": 2,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 49630,
+            "approved": 26868,
+            "denied": 5424,
+            "pending": 663951
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 49630,
+            "approved": 26868,
+            "denied": 5424,
+            "pending": 663951
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-04-01",
+      "periodEnd": "2026-04-30",
+      "label": "Apr 2026",
+      "fy": 2026,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 47630,
+            "approved": 22560,
+            "denied": 5009,
+            "pending": 683960
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 47630,
+            "approved": 22560,
+            "denied": 5009,
+            "pending": 683960
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-05-01",
+      "periodEnd": "2026-05-31",
+      "label": "May 2026",
+      "fy": 2026,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 49534,
+            "approved": 17038,
+            "denied": 3757,
+            "pending": 712572
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 49534,
+            "approved": 17038,
+            "denied": 3757,
+            "pending": 712572
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-06-01",
+      "periodEnd": "2026-06-30",
+      "label": "Jun 2026",
+      "fy": 2026,
+      "fiscalQuarter": 3,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 53392,
+            "approved": 18439,
+            "denied": 3852,
+            "pending": 744412
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 53392,
+            "approved": 18439,
+            "denied": 3852,
+            "pending": 744412
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-07-31",
+      "label": "Jul 2026",
+      "fy": 2026,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 55579,
+            "approved": 16514,
+            "denied": 4160,
+            "pending": 778489
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 55579,
+            "approved": 16514,
+            "denied": 4160,
+            "pending": 778489
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-08-01",
+      "periodEnd": "2026-08-31",
+      "label": "Aug 2026",
+      "fy": 2026,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 54492,
+            "approved": 15349,
+            "denied": 4213,
+            "pending": 813453
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 54492,
+            "approved": 15349,
+            "denied": 4213,
+            "pending": 813453
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-09-01",
+      "periodEnd": "2026-09-30",
+      "label": "Sep 2026",
+      "fy": 2026,
+      "fiscalQuarter": 4,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 52297,
+            "approved": 19187,
+            "denied": 4227,
+            "pending": 842677
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 52297,
+            "approved": 19187,
+            "denied": 4227,
+            "pending": 842677
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "periodStart": "2026-10-01",
+      "periodEnd": "2026-10-31",
+      "label": "Oct 2026",
+      "fy": 2027,
+      "fiscalQuarter": 1,
+      "offices": {
+        "TOTAL": {
+          "code": "TOTAL",
+          "name": "All Field Offices (National)",
+          "state": null,
+          "nat": {
+            "received": 46192,
+            "approved": 11006,
+            "denied": 4089,
+            "pending": 873390
+          },
+          "mil": {
+            "received": null,
+            "approved": null,
+            "denied": null,
+            "pending": null
+          },
+          "total": {
+            "received": 46192,
+            "approved": 11006,
+            "denied": 4089,
+            "pending": 873390
+          },
+          "suppressed": {
+            "nat": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "mil": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            },
+            "total": {
+              "received": false,
+              "approved": false,
+              "denied": false,
+              "pending": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sourceFile": "n400_monthly_national_nov2022_oct2026_v9.xlsx",
+  "generatedNote": "Generated by scripts/ingest_n400_monthly.py from USCIS's monthly national (not field-office-level) N-400 workbook. Do not hand-edit; re-run the script against the source workbook instead."
+}

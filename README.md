@@ -322,6 +322,35 @@ one quarter (see Data-quality notes).
   carry meaning where z-score does. The legend note gained a one-line
   "Larger dots are further from that typical range" to explain the new
   encoding.
+- **Monthly extension (N-400 only):** USCIS also publishes a single
+  national (not field-office-level) monthly N-400 workbook --
+  `scripts/ingest_n400_monthly.py` ingests its "N-400" sheet into
+  `data/n400_monthly.json` (the full month range, not just the new tail --
+  re-running it is a full regenerate, same philosophy as the quarterly
+  ingest scripts). `monthlyExtensionRows()` filters that to whatever months
+  fall after the last quarter in `data/n400_quarterly.json`, and *only*
+  when "All Field Offices" is selected (this report has no office
+  breakdown at all); `activePeriods()` appends those rows to the quarterly
+  backbone for every time-series chart/table (`quarterLabels()`,
+  `seriesFor()`, `axisYearsArray()`, `partiesArray()`, milestone
+  positioning, etc. all read `activePeriods()` instead of
+  `state.quarterKeys` now) while `state.quarterKeys` itself -- and
+  everything keyed off it directly, like the map and the outlier panel --
+  stays exactly as it was, untouched by this at all. Each monthly point is
+  visually distinguished with a lighter line color (`monthlyFadeOverlay()`)
+  rather than Chart.js's per-segment `segment.borderColor`/`borderDash`
+  styling, which turned out to silently fail to redraw for a short run of
+  segments at the very end of a dataset in the Chart.js build this app
+  vendors (reproduced and confirmed in isolation); the overlay is a second
+  full dataset layered on top of the real one instead, which also surfaced
+  that this Chart.js build draws *earlier*-indexed datasets on top of later
+  ones (backwards from the naive assumption), so every overlay has to come
+  *before* its line in the `datasets` array, not after. A dynamic note
+  above the charts explains the extension, names the exact month range,
+  and calls out that it combines standard + military naturalization (the
+  monthly report has no such split, unlike the quarterly non-military rate
+  the Denial rate chart otherwise uses) -- shown/hidden by the same
+  condition as the extension itself.
 
 ## Local preview
 
